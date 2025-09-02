@@ -1,6 +1,6 @@
 import { NavigationContainer } from '@react-navigation/native';
 import { createStackNavigator } from '@react-navigation/stack';
-import LoginScreen from "./screens/LoginScreen.js";
+import BookForm from "./screens/BookForm.js";
 import ConfirmationScreen from "./screens/ConfirmationScreen.js"; 
 
 const Stack = createStackNavigator();
@@ -8,8 +8,8 @@ const Stack = createStackNavigator();
 export default function App() {
   return (
     <NavigationContainer>
-      <Stack.Navigator initialRouteName="Login">
-        <Stack.Screen name="Login" component={LoginScreen} />
+      <Stack.Navigator initialRouteName="Book Form">
+        <Stack.Screen name="Book Form" component={BookForm} />
         <Stack.Screen name="Submitted" component={ConfirmationScreen} />
       </Stack.Navigator>
     </NavigationContainer>

@@ -51,7 +51,7 @@ export default function App({ navigation }) {
       <Button title="Submit" onPress={() => navigation.navigate("Submitted")} />
     </View>
   );
-}
+} 
 
 const styles = StyleSheet.create({
   container: {
